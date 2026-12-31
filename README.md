@@ -1,16 +1,21 @@
-## Hi there 👋
+# Ahsan Ellahi — AI Engineer
 
-<!--
-**ahsanellahiproffessional-svg/ahsanellahiproffessional-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer and Agentic AI Developer based in Lahore, Pakistan. I build agentic AI systems, data pipelines and automation with Python.
 
-Here are some ideas to get you started:
+## What I build
+- **Agentic AI systems** — multi-agent workflows with LangGraph, tool calling, memory and RAG
+- **Data systems** — data warehousing, ETL pipelines, data quality and BI reporting
+- **AI products** — WhatsApp scheduling agents, voice billing in Urdu, real-time chat apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Live projects
+- Portfolio: https://ahsanellahiproffessional-svg.github.io/ahsan-ellahi-portfolio/
+- Real-time chatting app (FastAPI + WebSockets): https://real-chatting-app.onrender.com
+- Voice billing demo: https://ahsanellahiproffessional-svg.github.io/voice-billing-demo/
+- School fee bot: https://ahsanellahiproffessional-svg.github.io/school-fee-bot/
+
+## Skills
+Python, LangGraph, FastAPI, RAG, embeddings, SQL, data warehousing, ETL, data visualization, JavaScript
+
+## Contact
+- Email: ahsanellahiproffessional@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ahsan-ellahi-261028359/
